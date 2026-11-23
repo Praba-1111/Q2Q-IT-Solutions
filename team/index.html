@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team | Q2Q IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .team-section-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--text-main);
+            margin: 3rem auto 1rem;
+            max-width: 800px;
+            text-align: left;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin: 0 auto 2rem;
+            max-width: 800px;
+        }
+
+        .team-card {
+            background: var(--surface-color);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .team-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-color);
+        }
+
+        .team-photo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #E8E8E8;
+            object-fit: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 0.8rem;
+            margin-right: 2rem;
+            flex-shrink: 0;
+        }
+
+        .team-info {
+            flex-grow: 1;
+        }
+
+        .team-name {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            color: var(--text-main);
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .team-role {
+            color: var(--text-main);
+            font-size: 0.95rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .team-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .team-details p {
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .icon {
+            width: 16px;
+            height: 16px;
+            opacity: 0.6;
+        }
+
+        @media (max-width: 768px) {
+            .team-card {
+                flex-direction: column;
+                text-align: center;
+                padding: 2rem 1rem;
+            }
+
+            .team-photo {
+                margin-right: 0;
+                margin-bottom: 1rem;
+            }
+
+            .team-details {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/png" href="/favicon.ico">
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" class="logo">Q2Q <span
+                style="color: var(--text-muted); font-weight: 400; font-size: 1.2rem;">IT SOLUTIONS</span></a>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../careers/index.html" target="_blank">Careers</a></li>
+                <li><a href="index.html">Team</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="services">
+            <h2 class="section-title">Our Team</h2>
+
+            <!-- Leadership Team Section: Displays profiles for founders and C-level executives -->
+            <h3 class="team-section-title">Leadership Team</h3>
+            <div class="team-grid">
+                <!--Founder-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/founder.png" alt="Loga Prabakar VS" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=LP'">
+                    <div class="team-info">
+                        <div class="team-name">Loga Prabakar VS</div>
+                        <div class="team-role">Founder & CEO</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Infinite Computer Solutions</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Co-Founder -->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/co-founder.png" alt="Yukesh Ramalingam" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=YR'">
+                    <div class="team-info">
+                        <div class="team-name">Yukesh Ramalingam</div>
+                        <div class="team-role">Co-Founder & CTO</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> COSGrid Networks</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Co-Founder -->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/gaurav.png" alt="Gaurav D" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=GD'">
+                    <div class="team-info">
+                        <div class="team-name">Gaurav D</div>
+                        <div class="team-role">CIO & CPO</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Q2Q IT SOLUTIONS</p>
+                            <!-- <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Talent and HR Section: Displays profiles for human resources and talent acquisition leaders -->
+            <h3 class="team-section-title">Talent and HR</h3>
+            <div class="team-grid">
+                <!-- Head of Talent Acquisition-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/darshika.png" alt="Darshika R.K" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=DR'">
+                    <div class="team-info">
+                        <div class="team-name">Darshika R.K</div>
+                        <div class="team-role">Head of Talent Acquisition & CHRO</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Ex-ERP Roots</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Team Section: Displays profiles for engineers, developers, and specialists -->
+            <h3 class="team-section-title">Technical Team</h3>
+            <div class="team-grid">
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/muthuraja.png" alt="Muthu Raja" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=MR'">
+                    <div class="team-info">
+                        <div class="team-name">Muthu Raja</div>
+                        <div class="team-role">Senior Cybersecurity Specialist</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Danfoss</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/kaviya.png" alt="Kaviya R" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=KR'">
+                    <div class="team-info">
+                        <div class="team-name">Kaviya R</div>
+                        <div class="team-role">Senior Cybersecurity Specialist</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> CLOUDVICE</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/pavithran.png" alt="Pavithran T" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=PT'">
+                    <div class="team-info">
+                        <div class="team-name">Pavithran T</div>
+                        <div class="team-role">Security Engineer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Wipro Connected Services</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/jayshree.png" alt="Jayshree Ranganathan" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=JR'">
+                    <div class="team-info">
+                        <div class="team-name">Jayshree Ranganathan</div>
+                        <div class="team-role">Senior Security Analyst & Software Developer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Bahwan Cybertek</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures\hemavaran.png" alt="Hemavarna S" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=HS'">
+                    <div class="team-info">
+                        <div class="team-name">Hemavarna S</div>
+                        <div class="team-role">Cloud & Cybersecurity Engineer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> HYLAND</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures\philipjames.png" alt="Philip James" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=PJ'">
+                    <div class="team-info">
+                        <div class="team-name">Philip James</div>
+                        <div class="team-role">Penetration Testing , Secure Developer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Ex-AppXcess</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <div class="team-card">
+                    <img src="../Team-profilepictures/gaurav.png" alt="Gaurav D" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=GD'">
+                    <div class="team-info">
+                        <div class="team-name">Gaurav D</div>
+                        <div class="team-role">AI Security Engineer & Developer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Q2Q IT SOLUTIONS</p>
+                            <!-- <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 2+ Years Experience</p> -->
+                        </div>
+                    </div>
+                </div>
+                <!-- Profile-->
+                <!--  <div class="team-card">
+                    <img src="../Images/philip.jpg" alt="Philip James" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=PJ'">
+                    <div class="team-info">
+                        <div class="team-name">Philip James</div>
+                        <div class="team-role">Penetration Testing , Secure Developer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Ex-AppXcess</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div> -->
+                <!--  <div class="team-card">
+                    <img src="../Images/philip.jpg" alt="Philip James" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=PJ'">
+                    <div class="team-info">
+                        <div class="team-name">Philip James</div>
+                        <div class="team-role">Penetration Testing , Secure Developer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Ex-AppXcess</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div> -->
+                <!--  <div class="team-card">
+                    <img src="../Images/philip.jpg" alt="Philip James" class="team-photo"
+                        onerror="this.src='https://via.placeholder.com/80/E8E8E8/999999?text=PJ'">
+                    <div class="team-info">
+                        <div class="team-name">Philip James</div>
+                        <div class="team-role">Penetration Testing , Secure Developer</div>
+                        <div class="team-details">
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg> Ex-AppXcess</p>
+                            <p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 1+ Years Experience</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="/components/footer.js"></script>
+    <script src="../script.js"></script>
+</body>
+
+</html>
